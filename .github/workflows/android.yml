@@ -204,5 +204,4 @@ jobs:
           gh release create "$GITHUB_REF_NAME" target/android/starling-*.apk \
             target/android/StarlingVisuals.zip \
             --title "Starling $GITHUB_REF_NAME" --notes-file packaging/android/release-notes.md \
-            --latest      - name: Add replay mod
-        run: python3 replay_patch.py .
+            --latest
